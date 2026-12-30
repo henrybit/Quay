@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+
+# SvelteKit / Vite
+.svelte-kit/
+build/
+dist/
+vite.config.ts.timestamp-*
+vite.config.js.timestamp-*
+
+# Tauri / Rust
+src-tauri/target/
+src-tauri/gen/schemas/
+WixTools/
+NSIS/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & debug
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test / coverage
+coverage/
+.nyc_output/
+playwright-report/
+test-results/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.swp
+*.swo
+*~
+
+# Local tooling caches
+.eslintcache
+.turbo/
+.cache/
+.pnpm-store/
